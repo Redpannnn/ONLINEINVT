@@ -168,6 +168,17 @@ const templates: TemplateItem[] = [
     url: 'https://crimson-velvet.memoraa-invitation.my.id/',
   },
   {
+    id: 'basic-love-letter',
+    name: 'Love Letter',
+    slug: 'basic-love-letter',
+    category: 'luxury',
+    description: 'penuh kemewahan untuk hari istimewamu.',
+    image: 'https://ik.imagekit.io/au8q7zdvt/COVER/LETTER%20LOVE.jpg',
+    price: 'Rp 40.000',
+    features: ['Responsif', 'Musik Latar', 'Galery Foto'],
+    url: 'https://loveletter.memoraa-invitation.my.id/',
+  },
+  {
     id: 'eksklusif-serene',
     name: 'Serene Love',
     slug: 'eksklusif-serene-love',
