@@ -256,6 +256,17 @@ const templates: TemplateItem[] = [
     url: 'https://javanese-terrace.memoraa-invitation.my.id/',
   },
   {
+    id: 'eksklusif-wayang-serenity',
+    name: 'Wayang Serenity',
+    slug: 'eksklusif-wayang-serenity',
+    category: 'adat',
+    description: 'Nuansa teras Jawa yang asri dengan ornamen khas budaya Jawa. Menghadirkan kesan tenang, anggun, dan penuh kehangatan untuk hari istimewamu.',
+    image: 'https://ik.imagekit.io/au8q7zdvt/COVER/WAYANG-SERENITY.jpg',
+    price: 'Rp 45.000',
+    features: ['Animasi Halus', 'Video Cover', 'Maps Interaktif', 'RSVP'],
+    url: 'https://wayangserenity.memoraa-invitation.my.id/',
+  },
+  {
     id: 'eksklusif-vintage-peacock',
     name: 'Vintage Peacock',
     slug: 'eksklusif-vintage-peacock',
