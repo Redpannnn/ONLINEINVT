@@ -178,6 +178,17 @@ const templates: TemplateItem[] = [
     features: ['Responsif', 'Musik Latar', 'Galery Foto'],
     url: 'https://loveletter.memoraa-invitation.my.id/',
   },
+   {
+    id: 'basic-sage-olive',
+    name: 'Sage Olive',
+    slug: 'basic-sage-olive',
+    category: 'luxury',
+    description: 'penuh kemewahan untuk hari istimewamu.',
+    image: 'https://ik.imagekit.io/au8q7zdvt/COVER/LETTER%20LOVE.jpg',
+    price: 'Rp 35.000',
+    features: ['Responsif', 'Musik Latar', 'Galery Foto'],
+    url: 'https://sageolive.masmaestro123.workers.dev/',
+  },
   {
     id: 'eksklusif-serene',
     name: 'Serene Love',
