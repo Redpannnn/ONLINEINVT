@@ -41,7 +41,7 @@ const templates: TemplateItem[] = [
     slug: 'basic-tropical-garden',
     category: 'adat',
     description: 'Nuansa autumn yang hangat dengan sentuhan budaya Minangkabau. Menghadirkan kesan alami, hangat, dan penuh cinta untuk hari bahagiamu.',
-    image: 'https://ik.imagekit.io/au8q7zdvt/COVER/COVER.png',
+    image: 'https://cdn.jsdelivr.net/gh/Redpannnn/aset-memoraa@main/MEDIA%20TROPICAL%20GARDEN/BG-TROPICAL.jpg',
     price: 'Rp 50.000',
     features: ['Responsif', 'Musik Latar', 'Galery Foto'],
     url: 'https://tropicalgarden.memoraa-invitation.my.id/',
