@@ -184,7 +184,7 @@ const templates: TemplateItem[] = [
     slug: 'basic-sage-olive',
     category: 'luxury',
     description: 'penuh kemewahan untuk hari istimewamu.',
-    image: 'https://cdn.jsdelivr.net/gh/Redpannnn/aset-memoraa@main/SAGE-OLIVE/SAGE-OLVE-BG.png',
+    image: 'https://cdn.jsdelivr.net/gh/Redpannnn/aset-memoraa@main/SAGE-OLIVE/SAGE-BG.jpg',
     price: 'Rp 40.000',
     features: ['Responsif', 'Musik Latar', 'Galery Foto'],
     url: 'https://sageolive.masmaestro123.workers.dev/',
