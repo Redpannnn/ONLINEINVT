@@ -36,15 +36,15 @@ interface TemplateItem {
 
 const templates: TemplateItem[] = [
   {
-    id: 'basic-tropical-garden',
-    name: 'Tropical Garden',
-    slug: 'basic-tropical-garden',
+    id: 'basic-parahyangan',
+    name: 'Parahyangan',
+    slug: 'basic-parahyangan',
     category: 'adat',
     description: 'Nuansa autumn yang hangat dengan sentuhan budaya Minangkabau. Menghadirkan kesan alami, hangat, dan penuh cinta untuk hari bahagiamu.',
-    image: 'https://cdn.jsdelivr.net/gh/Redpannnn/aset-memoraa@main/MEDIA%20TROPICAL%20GARDEN/BG-TROPICAL.jpg',
+    image: 'https://cdn.jsdelivr.net/gh/Redpannnn/aset-memoraa@main/PARAHYANGAN/Media/COVER.jpg',
     price: 'Rp 50.000',
     features: ['Responsif', 'Musik Latar', 'Galery Foto'],
-    url: 'https://tropicalgarden.memoraa-invitation.my.id/',
+    url: 'https://parahyangan.masmaestro123.workers.dev/',
   },
   {
     id: 'basic-soft-bloom',
@@ -287,6 +287,17 @@ const templates: TemplateItem[] = [
     price: 'Rp 45.000',
     features: ['Animasi Halus', 'Video Cover', 'Maps Interaktif', 'RSVP'],
     url: 'https://hengky-sindi.memoraa-invitation.my.id/',
+  },
+  {
+    id: 'basic-tropical-garden',
+    name: 'Tropical Garden',
+    slug: 'basic-tropical-garden',
+    category: 'adat',
+    description: 'Nuansa autumn yang hangat dengan sentuhan budaya Minangkabau. Menghadirkan kesan alami, hangat, dan penuh cinta untuk hari bahagiamu.',
+    image: 'https://cdn.jsdelivr.net/gh/Redpannnn/aset-memoraa@main/MEDIA%20TROPICAL%20GARDEN/BG-TROPICAL.jpg',
+    price: 'Rp 40.000',
+    features: ['Responsif', 'Musik Latar', 'Galery Foto'],
+    url: 'https://tropicalgarden.memoraa-invitation.my.id/',
   },
 ];
 
