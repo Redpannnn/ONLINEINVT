@@ -44,7 +44,7 @@ const templates: TemplateItem[] = [
     image: 'https://cdn.jsdelivr.net/gh/Redpannnn/aset-memoraa@main/PARAHYANGAN/Media/COVER.jpg',
     price: 'Rp 50.000',
     features: ['Responsif', 'Musik Latar', 'Galery Foto'],
-    url: 'https://parahyangan.masmaestro123.workers.dev/',
+    url: 'https://parahyangan.memoraa-invitation.my.id/',
   },
   {
     id: 'basic-soft-bloom',
