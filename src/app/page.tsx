@@ -198,7 +198,7 @@ const templates: TemplateItem[] = [
     image: 'https://ik.imagekit.io/au8q7zdvt/COVER/SERENE%20LOVE.jpg?updatedAt=1795642442924',
     price: 'Rp 40.000',
     features: ['Animasi Halus', 'Video Cover', 'Maps Interaktif', 'RSVP'],
-    url: 'https://serene-love.memoraa-invitation.my.id/',
+    url: 'https://serenelove.memoraa-invitation.my.id/',
   },
   {
     id: 'eksklusif-vintage-tapestry',
