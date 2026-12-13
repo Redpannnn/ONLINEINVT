@@ -190,6 +190,17 @@ const templates: TemplateItem[] = [
     url: 'https://sageolive.masmaestro123.workers.dev/',
   },
   {
+    id: 'basic-celestial-blue',
+    name: 'Celestial Blue',
+    slug: 'basic-sage-olive',
+    category: 'luxury',
+    description: 'penuh kemewahan untuk hari istimewamu.',
+    image: 'https://cdn.jsdelivr.net/gh/Redpannnn/aset-memoraa@main/CELESTIAL-BLUE/COVER.jpg',
+    price: 'Rp 40.000',
+    features: ['Responsif', 'Musik Latar', 'Galery Foto'],
+    url: 'https://celestialblue.pages.dev/',
+  },
+  {
     id: 'eksklusif-serene',
     name: 'Serene Love',
     slug: 'eksklusif-serene-love',
