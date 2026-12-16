@@ -14,13 +14,20 @@ import {
   Brush,
   Gem,
   Camera,
+  Flower2,
 } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { useEffect, useState } from 'react';
 
 /* ─── data ─── */
-type TemplateCategory = 'adat' | 'minimalis' | 'ilustrasi' | 'luxury' | 'photo-series';
+type TemplateCategory =
+  | 'adat'
+  | 'minimalis'
+  | 'ilustrasi'
+  | 'luxury'
+  | 'photo-series'
+  | 'floral';
 
 interface TemplateItem {
   id: string;
@@ -189,7 +196,7 @@ const templates: TemplateItem[] = [
     features: ['Responsif', 'Musik Latar', 'Galery Foto'],
     url: 'https://loveletter.memoraa-invitation.my.id/',
   },
-   {
+  {
     id: 'basic-sage-olive',
     name: 'Sage Olive',
     slug: 'basic-sage-olive',
@@ -314,7 +321,7 @@ const templates: TemplateItem[] = [
     id: 'basic-tropical-garden',
     name: 'Tropical Garden',
     slug: 'basic-tropical-garden',
-    category: 'adat',
+    category: 'floral',
     description: 'Nuansa autumn yang hangat dengan sentuhan budaya Minangkabau. Menghadirkan kesan alami, hangat, dan penuh cinta untuk hari bahagiamu.',
     image: 'https://cdn.jsdelivr.net/gh/Redpannnn/aset-memoraa@main/MEDIA%20TROPICAL%20GARDEN/BG-TROPICAL.jpg',
     price: 'Rp 40.000',
@@ -362,6 +369,13 @@ const categoryConfig: Record<
     color: 'bg-sky-100 text-sky-700 border-sky-200 dark:bg-sky-950/50 dark:text-sky-300 dark:border-sky-800',
     desc: 'Seri foto berkesan dengan nuansa sinematik',
   },
+  floral: {
+    label: 'Floral',
+    shortLabel: 'Floral',
+    icon: Flower2,
+    color: 'bg-pink-100 text-pink-700 border-pink-200 dark:bg-pink-950/50 dark:text-pink-300 dark:border-pink-800',
+    desc: 'Nuansa taman dan bunga yang segar serta romantis',
+  },
 };
 
 const categoryOrder: TemplateCategory[] = [
@@ -370,6 +384,7 @@ const categoryOrder: TemplateCategory[] = [
   'ilustrasi',
   'luxury',
   'photo-series',
+  'floral',
 ];
 
 /* ─── components ─── */
@@ -570,7 +585,7 @@ export default function Home() {
           </div>
 
           {/* Stats row */}
-          <div className="grid grid-cols-3 gap-2 sm:gap-3 xl:grid-cols-6">
+          <div className="grid grid-cols-3 gap-2 sm:gap-3 xl:grid-cols-7">
             {[
               { id: 'stat-total', label: 'Total Template', value: `${templates.length}`, icon: ImageIcon },
               { id: 'stat-adat', label: 'Adat', value: `${templates.filter((t) => t.category === 'adat').length}`, icon: Landmark },
@@ -578,6 +593,7 @@ export default function Home() {
               { id: 'stat-ilustrasi', label: 'Ilustrasi', value: `${templates.filter((t) => t.category === 'ilustrasi').length}`, icon: Brush },
               { id: 'stat-luxury', label: 'Luxury', value: `${templates.filter((t) => t.category === 'luxury').length}`, icon: Gem },
               { id: 'stat-photo-series', label: 'Photo Series', value: `${templates.filter((t) => t.category === 'photo-series').length}`, icon: Camera },
+              { id: 'stat-floral', label: 'Floral', value: `${templates.filter((t) => t.category === 'floral').length}`, icon: Flower2 },
             ].map((stat) => (
               <div
                 key={stat.id}
